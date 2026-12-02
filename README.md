@@ -10,7 +10,7 @@ For a quick and minimal setup, this notebook is designed to run in [Google Colab
 3. Select **File > Upload Notebook** and choose the downloaded `.ipynb` file.
 
 ### 💾 Dataset Setup
-1. Download the provided CSV dataset directly from this repository, or find the equivalent data on [Kaggle]([https://www.kaggle.com/](https://www.kaggle.com/datasets/imtkaggleteam/vehicle-insurance-data/data)). (Note: if downloading from Kaggle, ensure to download the 2011-2014 dataset called `motor_data11-14lats.csv`)
+1. Download the provided CSV dataset directly from this repository, or find the equivalent data on [Kaggle](https://www.kaggle.com/datasets/imtkaggleteam/vehicle-insurance-data/data).  (Note: if downloading from Kaggle, ensure to download the 2011-2014 dataset called `motor_data11-14lats.csv`)
 2. Upload the dataset file to your [Google Drive](https://drive.google.com/).
 3. Create the following folder structure under your main **Google Drive**:
    - `CMP6202/`
