@@ -2,7 +2,8 @@
 A university module project exploring and comparing multiple machine learning algorithms to predict vehicle insurance premium costs.
 ---
 ## ⚙️ How to Run
-For a quick and minimal setup, this notebook is designed to run in [Google Colab](https://colab.research.google.com/).
+For a quick and minimal setup, this notebook is designed to run in [Google Colab](https://colab.research.google.com/). <br>
+Due to the large size of the dataset (>25mb), it cannot be uploaded to the repository directly. You must access this through the kaggle link provided.
 
 ### 🐍 Jupyter Notebook (.ipynb)
 1. Download the `.ipynb` file from this repository.
@@ -10,7 +11,7 @@ For a quick and minimal setup, this notebook is designed to run in [Google Colab
 3. Select **File > Upload Notebook** and choose the downloaded `.ipynb` file.
 
 ### 💾 Dataset Setup
-1. Download the provided CSV dataset directly from this repository, or find the equivalent data on [Kaggle](https://www.kaggle.com/datasets/imtkaggleteam/vehicle-insurance-data/data).  (Note: if downloading from Kaggle, ensure to download the 2011-2014 dataset called `motor_data11-14lats.csv`)
+1. Download the CSV Dataset from [Kaggle](https://www.kaggle.com/datasets/imtkaggleteam/vehicle-insurance-data/data).  (Note: Ensure to download the 2011-2014 dataset called `motor_data11-14lats.csv`)
 2. Upload the dataset file to your [Google Drive](https://drive.google.com/).
 3. Create the following folder structure under your main **Google Drive**:
    - `CMP6202/`
